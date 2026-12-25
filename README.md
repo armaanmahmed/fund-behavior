@@ -14,7 +14,7 @@ This project parses SEC Form 13F bulk data to examine how hedge funds and instit
 The `analysis.ipynb` notebook provides:
 
 - **Data loading**: Reads quarterly SEC 13F bulk TSV files (INFOTABLE, COVERPAGE, SUBMISSION)
-- **AI stock matching**: Maps issuer names to a curated list of AI-related tickers
+- **AI stock matching**: Maps CUSIPs to a curated list of AI-related tickers
 - **Aggregation by stock**: Ranks AI stocks by total institutional investment value
 - **Aggregation by manager**: Identifies funds with the largest AI holdings
 
@@ -55,6 +55,7 @@ The project uses SEC 13F bulk data in TSV format. Each quarter directory (e.g., 
 
 **Data sources:**
 - [SEC 13F Data Sets](https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets)
+- [sec-13f-data](https://github.com/armaanmahmed/sec-13f-data) — the same quarterly zips (2013 Q2 – 2023 Q4) in bulk, stored with Git LFS. You can copy the `datasets/*_form13f.zip` files you need into `data/raw/` and run `scripts/process_zip_files.sh` from the repo root to unzip them into quarter directories.
 
 ## Project Structure
 
@@ -64,7 +65,7 @@ fund-behavior/
 ├── ai_stocks.py        # AI stock ticker definitions
 ├── data/
 │   ├── raw/            # 13F bulk data by quarter
-│   └── reference/      # Ticker lookup files
+│   └── reference/      # SEC reference material (not used by the notebook)
 └── pyproject.toml      # Dependencies
 ```
 
@@ -82,7 +83,7 @@ The `ai_stocks.py` module defines the AI stock universe across categories:
 ## Additional Resources
 
 - [SEC Form 13F FAQ](https://www.sec.gov/rules-regulations/staff-guidance/division-investment-management-frequently-asked-questions/frequently-asked-questions-about-form-13f)
-- [SEC Company Tickers](https://www.sec.gov/files/company_tickers.json)
+- [SEC Company Tickers](https://www.sec.gov/files/company_tickers.json) (copy in `data/reference/`, reference only)
 - The README for the Form 13F datasets (included in `data/reference/`)
 
 ## License
