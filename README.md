@@ -17,6 +17,7 @@ The `analysis.ipynb` notebook provides:
 - **AI stock matching**: Maps CUSIPs to a curated list of AI-related tickers
 - **Aggregation by stock**: Ranks AI stocks by total institutional investment value
 - **Aggregation by manager**: Identifies funds with the largest AI holdings
+- **Options**: Reports calls and puts on AI stocks separately from share holdings
 
 ## Setup
 
