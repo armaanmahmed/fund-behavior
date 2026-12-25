@@ -86,3 +86,15 @@ AI_TRANSITION_DATES = {
 }
 
 ALL_AI_TICKERS = set().union(*AI_STOCKS.values())
+
+# CUSIP issuer prefixes (first 6 characters, covers all share classes)
+# these can change over time (e.g. Broadcom in 2018), so recheck before using older quarters
+AI_CUSIP_PREFIXES = {
+    "NVDA": "67066G", "AMD": "007903", "AVGO": "11135F", "TSM": "874039", "ASML": "N07059",
+    "MU": "595112", "INTC": "458140", "MSFT": "594918", "GOOGL": "02079K", "AMZN": "023135",
+    "ORCL": "68389X", "PLTR": "69608A", "AI": "12468P", "CRM": "79466L", "NOW": "81762P",
+    "SNOW": "833445", "META": "30303M", "DUOL": "26603R", "ADBE": "00724F", "TSLA": "88160R",
+    "ANET": "040413", "DELL": "24703L", "SMCI": "86800U", "AMAT": "038222", "LRCX": "512807",
+    "KLAC": "482480", "QCOM": "747525",
+}
+assert set(AI_CUSIP_PREFIXES) == ALL_AI_TICKERS
