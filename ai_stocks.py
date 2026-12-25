@@ -3,54 +3,54 @@
 
 AI_STOCKS = {
     "ai_semiconductors": [
-        "NVDA",   # NVIDIA - $4.57T - GPUs, data center accelerators
-        "AMD",    # AMD - $350B - MI300X accelerators, ROCm
-        "AVGO",   # Broadcom - $1.65T - Custom AI chips (ASICs)
-        "TSM",    # TSMC - $1.53T - AI chip manufacturing
-        "ASML",   # ASML - $312B - EUV lithography equipment
-        "MU",     # Micron - $85B - High-bandwidth memory
-        "INTC",   # Intel - $90B - Gaudi accelerators
+        "NVDA",   # NVIDIA - GPUs, data center accelerators
+        "AMD",    # AMD - MI300X accelerators, ROCm
+        "AVGO",   # Broadcom - Custom AI chips (ASICs)
+        "TSM",    # TSMC - AI chip manufacturing
+        "ASML",   # ASML - EUV lithography equipment
+        "MU",     # Micron - High-bandwidth memory
+        "INTC",   # Intel - Gaudi accelerators
     ],
     
     "ai_cloud_infrastructure": [
-        "MSFT",   # Microsoft - $3.51T - Azure AI, Copilot, OpenAI partnership
-        "GOOGL",  # Alphabet - $3.80T - Google Cloud, Gemini, DeepMind
-        "AMZN",   # Amazon - $2.5T - AWS Bedrock, Amazon Q, Anthropic
-        "ORCL",   # Oracle - $558B - OCI Gen AI, Stargate Project
+        "MSFT",   # Microsoft - Azure AI, Copilot, OpenAI partnership
+        "GOOGL",  # Alphabet - Google Cloud, Gemini, DeepMind
+        "AMZN",   # Amazon - AWS Bedrock, Amazon Q, Anthropic
+        "ORCL",   # Oracle - OCI Gen AI, Stargate Project
     ],
     
     "enterprise_ai_platforms": [
-        "PLTR",   # Palantir - $417B - AIP, Foundry, Gotham
-        "AI"     # C3.ai - $2.5B - Enterprise AI applications
+        "PLTR",   # Palantir - AIP, Foundry, Gotham
+        "AI",     # C3.ai - Enterprise AI applications
     ],
     
     "ai_enhanced_saas": [
-        "CRM",    # Salesforce - $238B - Agentforce, Einstein
-        "NOW",    # ServiceNow - $153B - Now Assist, AI Agents
+        "CRM",    # Salesforce - Agentforce, Einstein
+        "NOW",    # ServiceNow - Now Assist, AI Agents
     ],
     
     "ai_data_platforms": [
-        "SNOW"   # Snowflake - $77B - Cortex AI, Arctic LLM
+        "SNOW",   # Snowflake - Cortex AI, Arctic LLM
     ],
     
     "consumer_ai_applications": [
-        "META",   # Meta - $1.66T - Llama, Meta AI, recommendation systems
-        "DUOL",   # Duolingo - $8.5B - GPT integration, Birdbrain
-        "ADBE",   # Adobe - $190B - Firefly generative AI
+        "META",   # Meta - Llama, Meta AI, recommendation systems
+        "DUOL",   # Duolingo - GPT integration, Birdbrain
+        "ADBE",   # Adobe - Firefly generative AI
     ],
     
     "ai_robotics_autonomy": [
-        "TSLA",   # Tesla - $1.48T - FSD, Optimus, Robotaxi
+        "TSLA",   # Tesla - FSD, Optimus, Robotaxi
     ],
     
     "ai_hardware_infrastructure": [
-        "ANET",   # Arista Networks - $165B - AI data center networking
-        "DELL",   # Dell Technologies - $85B - AI servers
-        "SMCI",   # Super Micro Computer - $26B - AI server systems
-        "AMAT",   # Applied Materials - $145B - Chip manufacturing equipment
-        "LRCX",   # Lam Research - $105B - Chip manufacturing equipment
-        "KLAC",   # KLA Corporation - $90B - Semiconductor process control
-        "QCOM",   # Qualcomm - $175B - Mobile/edge AI chips
+        "ANET",   # Arista Networks - AI data center networking
+        "DELL",   # Dell Technologies - AI servers
+        "SMCI",   # Super Micro Computer - AI server systems
+        "AMAT",   # Applied Materials - Chip manufacturing equipment
+        "LRCX",   # Lam Research - Chip manufacturing equipment
+        "KLAC",   # KLA Corporation - Semiconductor process control
+        "QCOM",   # Qualcomm - Mobile/edge AI chips
     ],
 }
 

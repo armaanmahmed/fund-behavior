@@ -34,6 +34,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # Clone and install dependencies
 git clone https://github.com/armaanmahmed/fund-behavior.git
+cd fund-behavior
 uv sync
 ```
 
@@ -54,6 +55,8 @@ The project uses SEC 13F bulk data in TSV format. Each quarter directory (e.g., 
 - `COVERPAGE.tsv` — Filer metadata (manager name, report date)
 - `SUBMISSION.tsv` — Filing metadata (submission type, filing date)
 
+The notebook supports quarters up to 2023 Q4. Starting in 2024 the SEC changed how the datasets are split by period, and that format isn't supported yet.
+
 **Data sources:**
 - [SEC 13F Data Sets](https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets)
 - [sec-13f-data](https://github.com/armaanmahmed/sec-13f-data) — the same quarterly zips (2013 Q2 – 2023 Q4) in bulk, stored with Git LFS. You can copy the `datasets/*_form13f.zip` files you need into `data/raw/` and run `scripts/process_zip_files.sh` from the repo root to unzip them into quarter directories.
@@ -64,6 +67,8 @@ The project uses SEC 13F bulk data in TSV format. Each quarter directory (e.g., 
 fund-behavior/
 ├── analysis.ipynb      # Main analysis notebook
 ├── ai_stocks.py        # AI stock ticker definitions
+├── scripts/
+│   └── process_zip_files.sh  # Unzips quarterly data into data/raw/
 ├── data/
 │   ├── raw/            # 13F bulk data by quarter
 │   └── reference/      # SEC reference material (not used by the notebook)
@@ -77,6 +82,8 @@ The `ai_stocks.py` module defines the AI stock universe across categories:
 - **Semiconductors**: NVDA, AMD, AVGO, TSM, ASML, MU, INTC
 - **Cloud infrastructure**: MSFT, GOOGL, AMZN, ORCL
 - **Enterprise platforms**: PLTR, AI
+- **AI-enhanced SaaS**: CRM, NOW
+- **Data platforms**: SNOW
 - **Consumer applications**: META, DUOL, ADBE
 - **Hardware infrastructure**: ANET, DELL, SMCI, AMAT, LRCX, KLAC, QCOM
 - **Robotics/autonomy**: TSLA
@@ -89,4 +96,4 @@ The `ai_stocks.py` module defines the AI stock universe across categories:
 
 ## License
 
-MIT
+MIT, see [LICENSE](LICENSE).
